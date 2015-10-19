@@ -1,4 +1,3 @@
 # Example
-* git branch test
-* git checkout test
-* git push --set-upstream origin test
+`git checkout -b test`
+`git push --set-upstream origin test`
